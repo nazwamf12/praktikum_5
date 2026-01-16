@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Nazwa Meilany Fauziah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        .project-card:hover .project-overlay { opacity: 1; }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+    <header class="fixed top-0 left-0 w-full glass-nav border-b shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-blue-600 tracking-tight">Nazwa.Dev</h1>
+            
+            <nav class="hidden md:flex space-x-8" aria-label="Navigasi utama">
+                <a href="#about" class="font-medium hover:text-blue-600 transition">Tentang</a>
+                <a href="#projects" class="font-medium hover:text-blue-600 transition">Proyek</a>
+                <a href="#contact" class="font-medium hover:text-blue-600 transition">Kontak</a>
+            </nav>
+
+            <button id="menu-btn" class="md:hidden p-2 text-gray-600">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b px-6 py-4 flex flex-col space-y-4">
+            <a href="#about" class="hover:text-blue-600 transition">Tentang</a>
+            <a href="#projects" class="hover:text-blue-600 transition">Proyek</a>
+            <a href="#contact" class="hover:text-blue-600 transition">Kontak</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="bg-white py-24 px-6 pt-32">
+            <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-12">
+                <div class="relative" data-aos="fade-right">
+                    <div class="absolute -inset-1 bg-blue-600 rounded-full blur opacity-25"></div>
+                    <img src="assets/image/foto-profil.jpg" alt="Nazwa Meilany Fauziah" 
+                         class="relative w-48 h-48 md:w-64 md:h-64 rounded-full object-cover shadow-2xl border-4 border-white" />
+                </div>
+
+                <div class="max-w-2xl text-center md:text-left" data-aos="fade-left">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">Halo, Saya <span class="text-blue-600">Nazwa Meilany Fauziah</span></h2>
+                    <p class="text-blue-500 font-semibold mb-4 italic">Mahasiswa Sistem Informasi @ UAD</p>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                        Berfokus pada pengembangan sistem informasi dan aktif dalam organisasi sebagai **Wakil Ketua PKM Center UAD**. Saya memiliki dedikasi tinggi dalam manajemen proyek, kerjasama tim, dan eksplorasi teknologi web modern.
+                    </p>
+                    <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                        <a href="#projects" class="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold shadow-lg hover:bg-blue-700 transition transform hover:-translate-y-1">Lihat Karya</a>
+                        <a href="#contact" class="border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition transform hover:-translate-y-1">Kontak</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-24 px-6 bg-gray-50">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold mb-4 text-gray-900">Proyek Unggulan</h2>
+                    <div class="w-20 h-1.5 bg-blue-600 mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-10">
+                    <article class="bg-white rounded-3xl shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden group project-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="relative overflow-hidden h-56 bg-gray-200">
+                            <img src="assets/image/proyek1.png" alt="CV Website" class="w-full h-full object-cover group-hover:scale-110 transition duration-500"/>
+                            <div class="absolute inset-0 bg-blue-900/40 opacity-0 project-overlay transition-opacity flex items-center justify-center">
+                                <span class="text-white font-bold border-2 border-white px-4 py-2 rounded-full">Live Preview</span>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <span class="text-xs font-bold text-blue-600 uppercase tracking-wider">Web Development</span>
+                            <h3 class="font-bold text-xl mt-2 mb-3 text-gray-900">Digital CV Website</h3>
+                            <p class="text-gray-500 mb-6 text-sm leading-relaxed">Pengembangan kurikulum vitae berbasis web untuk menampilkan profil profesional, skill, dan pengalaman secara interaktif.</p>
+                            <div class="flex gap-2">
+                                <span class="px-3 py-1 bg-blue-50 text-blue-600 text-xs rounded-full">HTML</span>
+                                <span class="px-3 py-1 bg-blue-50 text-blue-600 text-xs rounded-full">Tailwind</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="bg-white rounded-3xl shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden group project-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="relative overflow-hidden h-56 bg-gray-200">
+                            <img src="assets/image/proyek2.png" alt="Website Count Number" class="w-full h-full object-cover group-hover:scale-110 transition duration-500"/>
+                            <div class="absolute inset-0 bg-blue-900/40 opacity-0 project-overlay transition-opacity flex items-center justify-center">
+                                <span class="text-white font-bold border-2 border-white px-4 py-2 rounded-full">View Code</span>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <span class="text-xs font-bold text-green-600 uppercase tracking-wider">Javascript Task</span>
+                            <h3 class="font-bold text-xl mt-2 mb-3 text-gray-900">Web Count Number</h3>
+                            <p class="text-gray-500 mb-6 text-sm leading-relaxed">Aplikasi penghitung (counter) berbasis web yang mengimplementasikan logika JavaScript untuk manipulasi DOM secara real-time.</p>
+                            <div class="flex gap-2">
+                                <span class="px-3 py-1 bg-green-50 text-green-600 text-xs rounded-full">JavaScript</span>
+                                <span class="px-3 py-1 bg-green-50 text-green-600 text-xs rounded-full">Logic</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="bg-white rounded-3xl shadow-sm hover:shadow-2xl transition-all duration-300 overflow-hidden group project-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="relative overflow-hidden h-56 bg-gray-200">
+                            <img src="assets/image/proyek3.JPG" alt="PKM Center" class="w-full h-full object-cover group-hover:scale-110 transition duration-500"/>
+                            <div class="absolute inset-0 bg-blue-900/40 opacity-0 project-overlay transition-opacity flex items-center justify-center">
+                                <span class="text-white font-bold border-2 border-white px-4 py-2 rounded-full">Organization</span>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <span class="text-xs font-bold text-purple-600 uppercase tracking-wider">Leadership</span>
+                            <h3 class="font-bold text-xl mt-2 mb-3 text-gray-900">PKM Center UAD</h3>
+                            <p class="text-gray-500 mb-6 text-sm leading-relaxed">Berperan sebagai Wakil Ketua dalam mengelola pusat kreativitas mahasiswa, mengoordinasi program kerja, dan pengembangan minat bakat.</p>
+                            <div class="flex gap-2">
+                                <span class="px-3 py-1 bg-purple-50 text-purple-600 text-xs rounded-full">Management</span>
+                                <span class="px-3 py-1 bg-purple-50 text-purple-600 text-xs rounded-full">UAD</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-24 px-6 bg-white">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold mb-4 text-gray-900">Hubungi Saya</h2>
+                    <p class="text-gray-500">Mari berdiskusi tentang peluang kolaborasi atau proyek menarik lainnya.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-8 rounded-3xl text-center hover:bg-blue-50 transition border border-transparent hover:border-blue-100 group" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="bg-blue-100 text-blue-600 w-16 h-16 flex items-center justify-center rounded-2xl mx-auto mb-6 group-hover:scale-110 transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                            </svg>
+                        </div>
+                        <h4 class="font-bold mb-2 text-gray-900">Email</h4>
+                        <a href="mailto:nazwameilany@gmail.com" class="text-blue-600 hover:underline break-all text-sm">nazwameilany@gmail.com</a>
+                    </div>
+
+                    <div class="bg-gray-50 p-8 rounded-3xl text-center hover:bg-green-50 transition border border-transparent hover:border-green-100 group" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="bg-green-100 text-green-600 w-16 h-16 flex items-center justify-center rounded-2xl mx-auto mb-6 group-hover:scale-110 transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="w-8 h-8">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.517 4.55a1 1 0 01-.272 1.027l-2.012 2.012a11.042 11.042 0 005.516 5.516l2.012-2.012a1 1 0 011.027-.272l4.55 1.517a1 1 0 01.684.948V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                            </svg>
+                        </div>
+                        <h4 class="font-bold mb-2 text-gray-900">Whatsapp</h4>
+                        <a href="https://wa.me/6285741137259" class="text-green-600 hover:underline font-medium text-sm">+62 857 4113 7259</a>
+                    </div>
+
+                    <div class="bg-gray-50 p-8 rounded-3xl text-center hover:bg-red-50 transition border border-transparent hover:border-red-100 group" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="bg-red-100 text-red-600 w-16 h-16 flex items-center justify-center rounded-2xl mx-auto mb-6 group-hover:scale-110 transition">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="w-8 h-8">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11c1.104 0 2-.896 2-2s-.896-2-2-2-2 .896-2 2 .896 2 2 2z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 22s8-7.582 8-12A8 8 0 104 10c0 4.418 8 12 8 12z" />
+                            </svg>
+                        </div>
+                        <h4 class="font-bold mb-2 text-gray-900">Lokasi</h4>
+                        <p class="text-gray-600 text-sm">Wirosaban, Yogyakarta, Indonesia</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 py-12 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col items-center">
+            <h2 class="text-white text-xl font-bold mb-4 tracking-tight">Nazwa Meilany Fauziah</h2>
+            <p class="text-gray-500 text-sm mb-8">&copy; 2026 Nazwa Meilany. Proudly built with Tailwind CSS.</p>
+            <div class="flex space-x-6">
+                <span class="text-gray-400 text-xs font-mono uppercase tracking-widest">Information Systems Student</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
